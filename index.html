@@ -40,6 +40,7 @@
 <div class="card"><h3>歩留まりが入れられない</h3><p>材料ごとに歩留まり（可食部の割合）を入れて、使う量から原価を出します。</p></div>
 <div class="card"><h3>仕入れ値が上がった</h3><p>仕入れ値を変えると、その材料を使う全部のレシピが変わり、原価率がいくつになるかを一覧にします。</p></div>
 <div class="card"><h3>CSV が文字化けする</h3><p>BOM つきの UTF-8 で書き出すので、Excel で開いても文字化けしません。材料の CSV も取りこめます。</p></div>
+<div class="card"><h3>何をどれだけ買うか</h3><p>レシピごとの作る数を入れると、仕込む中間品と、仕入先ごとの買う量が出ます（iPhone・iPad 版）。在庫は引きません。</p></div>
 <div class="card"><h3>サブスクで突然ログアウト</h3><p>買い切りで、アカウントもありません。</p></div>
 </div>
 
@@ -48,6 +49,8 @@
 <tr><th>材料</th><td>仕入れ値（税込・税抜・8%／10%）・量と単位・自分で足す単位・歩留まり・仕入先</td></tr>
 <tr><th>レシピ</th><td>材料と中間品の使う量・何人前（何個）・原価・1人前・原価率・粗利</td></tr>
 <tr><th>売価</th><td>税込の売価から原価率／目標の原価率から税込の売価（端数は切り捨て・四捨五入・切り上げから選ぶ）</td></tr>
+<tr><th>作る数と買う量</th><td>作る数から、仕込む中間品・仕入先ごとの買う量・使う分の原価（iPhone・iPad 版）</td></tr>
+<tr><th>通貨と税率</th><td>通貨と税率の候補を変えられます（換算と税の判定はしません。iPhone・iPad 版）</td></tr>
 <tr><th>データ</th><td>iCloud Drive の書類・毎日の控え・CSV と PDF・アカウントなし・解析と広告なし</td></tr>
 </table>
 <p class="note"><a href="support.html">使い方</a>・<a href="privacy.html">プライバシーポリシー</a>・<a href="terms.html">利用規約</a>もご覧ください。</p>
@@ -68,7 +71,7 @@
 <div>
 <p class="eyebrow">A food cost notebook for iPhone, iPad and Android</p>
 <h1>What a dish costs to make,<br>and what to sell it for.</h1>
-<p class="lead">Enter purchase prices as they are (tax included or not, 8% and 10% mixed), and get cost, per-serving cost, cost rate and gross profit per dish, including yields and preps like sauces. Enter a target cost rate to get the tax-included price.</p>
+<p class="lead">Enter purchase prices as they are (tax included or not, different rates mixed), and get cost, per-serving cost, cost rate and gross profit per dish, including yields and preps like sauces. Enter a target cost rate to get the tax-included price.</p>
 <a class="cta" href="https://apps.apple.com/app/id6835220668" id="store">View on the App Store</a>
 <p class="note">One purchase unlocks everything. No in-app purchases, subscriptions or ads. The Google Play version is coming soon.</p>
 </div>
@@ -82,14 +85,17 @@
 <div class="card"><h3>No yield setting</h3><p>Set a yield (edible portion) per ingredient and cost is calculated from the amount used.</p></div>
 <div class="card"><h3>Prices went up</h3><p>Change a purchase price and every recipe that uses it updates, with a list of new cost rates.</p></div>
 <div class="card"><h3>Garbled CSV</h3><p>CSV is exported as UTF-8 with a BOM, so it opens cleanly in Excel. Import ingredients from CSV, too.</p></div>
+<div class="card"><h3>What to buy, and how much</h3><p>Enter how many servings you will make and see the preps to cook and the amounts to buy by supplier (iPhone and iPad). Stock on hand is not subtracted.</p></div>
 <div class="card"><h3>Logged out of a subscription</h3><p>One purchase, and no account.</p></div>
 </div>
 
 <h2>What it does</h2>
 <table>
-<tr><th>Ingredients</th><td>Purchase price (tax in or out, 8% or 10%), amount and unit, your own units, yield, supplier</td></tr>
+<tr><th>Ingredients</th><td>Purchase price (tax in or out, with its rate), amount and unit, your own units, yield, supplier</td></tr>
 <tr><th>Recipes</th><td>Amounts of ingredients and preps, servings (or pieces), cost, per serving, cost rate, gross profit</td></tr>
 <tr><th>Prices</th><td>Cost rate from a tax-included price, or a tax-included price from a target cost rate (round down, to nearest or up)</td></tr>
+<tr><th>Production and shopping</th><td>Preps to cook, amounts to buy by supplier and the cost of what you use (iPhone and iPad)</td></tr>
+<tr><th>Currency and tax</th><td>Choose the currency and your list of tax rates; no conversion and no tax judgement (iPhone and iPad)</td></tr>
 <tr><th>Data</th><td>iCloud Drive document, daily backups, CSV and PDF, no account, no analytics or ads</td></tr>
 </table>
 <p class="note">See also <a href="support.html">Help</a>, <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>

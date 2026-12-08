@@ -28,13 +28,17 @@
 <h2>1. レシピをつくる</h2>
 <p>ホームの［レシピをつくる］で名前と何人前（何個）を入れ、［材料を足す］で材料の名前を打ちます。前に入れた材料は候補に出ます。初めての材料は、その場で仕入れ値と量を入れます。</p>
 <h2>2. 仕入れ値の入れ方</h2>
-<p>レシートや請求書のとおりに入れます。税込か税抜か、税率（8%／10%）を選ぶと、アプリが税抜にそろえます。歩留まり（皮や骨を除いた可食部の割合）は材料ごとに入れられます。</p>
+<p>レシートや請求書のとおりに入れます。税込か税抜か、税率（日本は 8%／10%。iPhone・iPad 版は「通貨と税率」で候補を変えられます）を選ぶと、アプリが税抜にそろえます。歩留まり（皮や骨を除いた可食部の割合）は材料ごとに入れられます。</p>
 <h2>3. 中間品</h2>
 <p>ソースやだしは中間品として作り、仕上がりの量を入れます。ほかのレシピの材料に使えます。A が B を使い B が A を使うような輪はつくれません。</p>
 <h2>4. 売価と原価率</h2>
 <p>税込の売価を入れると原価率と粗利が出ます。目標の原価率を入れると、税込の売価を出します。端数の処理（切り捨て・四捨五入・切り上げ）は設定で選びます。</p>
+<h2>5. 作る数と買う量（iPhone・iPad）</h2>
+<p>ホーム右上のカートで、レシピごとの作る数（人前）を入れます。買う量は、使う量を歩留まりで割り戻し、仕入れの量の何口ぶんかを切り上げて仕入先ごとに出します。中間品は中の材料まで開きます。在庫は引きません。</p>
+<h2>6. 通貨と税率（iPhone・iPad）</h2>
+<p>設定の「通貨と税率」で、通貨と税率の候補を変えます。通貨を変えても入れた金額は換算しません。どの税率がかかるかはアプリでは判定しないので、お住まいの国の決まりを確かめて選んでください。Android 版は円と整数の税率だけです。Android 版で控えを読みこんで書き出し直すと通貨の設定は残らず、5.5% のような小数の税率を含む控えは読めません。</p>
 <h2>計算のしかた</h2>
-<p>1あたりの値段 = 税抜の仕入れ値 ÷（仕入れの量 × 歩留まり）。原価率 = 原価 ÷ 税抜の売価 × 100。税抜の売価 = 税込 ÷（1 + 税率）。途中は丸めず、出すときに原価は 0.1 円・原価率は 0.1% にします。</p>
+<p>1あたりの値段 = 税抜の仕入れ値 ÷（仕入れの量 × 歩留まり）。原価率 = 原価 ÷ 税抜の売価 × 100。税抜の売価 = 税込 ÷（1 + 税率）。途中は丸めず、出すときに原価は通貨の最小の単位の1けた下（円は 0.1 円）・原価率は 0.1% にします。</p>
 <h2>よくあるご質問</h2>
 <h3>スタッフと同時に使えますか</h3>
 <p>同時に直すことはできません。控えのファイル（.motone）を渡して、相手の端末で読みこんでください。</p>
@@ -62,13 +66,17 @@
 <h2>1. Make a recipe</h2>
 <p>Tap New Recipe on the home screen, enter a name and the number of servings (or pieces), then tap Add Ingredient and type an ingredient name. Ingredients you entered before are suggested. For a new one, enter its purchase price and amount right there.</p>
 <h2>2. Entering purchase prices</h2>
-<p>Enter them as on your receipt or invoice. Choose tax-included or not and the rate (8% or 10%), and the app lines them up without tax. Set a yield (edible portion after peeling or boning) per ingredient.</p>
+<p>Enter them as on your receipt or invoice. Choose tax-included or not and the tax rate (on iPhone and iPad you can edit the list of rates under Currency and tax), and the app lines them up without tax. Set a yield (edible portion after peeling or boning) per ingredient.</p>
 <h2>3. Preps</h2>
 <p>Make sauces and stocks as preps and enter how much they make. Use them as ingredients in other recipes. Loops (A uses B and B uses A) are not allowed.</p>
 <h2>4. Price and cost rate</h2>
 <p>Enter a tax-included price to see cost rate and gross profit, or a target cost rate to get the tax-included price. Choose rounding (down, to nearest or up) in Settings.</p>
+<h2>5. Production and shopping (iPhone and iPad)</h2>
+<p>Tap the cart at the top right of the home screen and enter how many servings of each recipe you will make. Amounts to buy are grossed up for yield, counted in whole purchase packs (rounded up) and grouped by supplier. Preps are broken down to their ingredients. Stock on hand is not subtracted.</p>
+<h2>6. Currency and tax (iPhone and iPad)</h2>
+<p>Change the currency and your list of tax rates in Settings. Amounts are not converted when you change currency. The app does not decide which rate applies, so check the rules where you are. The Android version supports yen and whole-number rates only: it does not keep the currency setting when you export again, and cannot read a backup containing a rate such as 5.5%.</p>
 <h2>How it is calculated</h2>
-<p>Price per unit = purchase price without tax ÷ (amount × yield). Cost rate = cost ÷ price without tax × 100. Price without tax = tax-included price ÷ (1 + rate). Nothing is rounded along the way; cost is shown to 0.1 yen and cost rate to 0.1%.</p>
+<p>Price per unit = purchase price without tax ÷ (amount × yield). Cost rate = cost ÷ price without tax × 100. Price without tax = tax-included price ÷ (1 + rate). Nothing is rounded along the way; cost is shown one digit below the smallest unit of your currency and cost rate to 0.1%.</p>
 <h2>FAQ</h2>
 <h3>Can staff use it at the same time?</h3>
 <p>No simultaneous editing. Give them a backup file (.motone) to import on their device.</p>
